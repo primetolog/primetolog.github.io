@@ -1,0 +1,38 @@
+/* Favori yayın sayfaları (docs/YAYIN.md §4 A2): dış kaynak yok, açık ve koyu tema */
+:root {
+  --bg: #ffffff;
+  --fg: #1b1d22;
+  --muted: #5d6270;
+  --line: #dfe2e8;
+  --accent: #2f55d4;
+  --code: #f2f4f7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171c;
+    --fg: #e7e9ee;
+    --muted: #a3a8b4;
+    --line: #2c3039;
+    --accent: #8aa6ff;
+    --code: #20232a;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+a { color: var(--accent); }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 0.4em 0; }
+h2 { font-size: 1.15rem; margin: 1.8em 0 0.5em; }
+.meta, .lang { color: var(--muted); font-size: 0.9rem; }
+article + article { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
+code { background: var(--code); padding: 0 4px; border-radius: 4px; font-size: 0.9em; }
+table { width: 100%; border-collapse: collapse; font-size: 0.92rem; display: block; overflow-x: auto; }
+th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+.hero { display: flex; gap: 16px; align-items: center; margin-top: 16px; }
+.hero img { width: 64px; height: 64px; }

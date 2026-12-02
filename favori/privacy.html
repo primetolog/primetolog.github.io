@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Favori · Gizlilik / Privacy</title>
+<meta name="description" content="Favori tarayıcı eklentisinin gizlilik metni. Privacy policy of the Favori browser extension.">
+<link rel="icon" href="icon-128.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+<!-- Kaynak: docs/PRIVACY.md. O belge değişince bu sayfa aynı gün güncellenir. -->
+<nav class="lang"><a href="#tr">Türkçe</a> · <a href="#en">English</a> · <a href="./">Favori</a></nav>
+
+<article id="tr" lang="tr">
+<h1>Favori Gizlilik Metni</h1>
+<p class="meta">Güncelleme: 2026-12-02 · Kapsam: Favori tarayıcı eklentisi; davetli bulut denemesinde Favori sunucusu ve web arşivi.</p>
+
+<h2>1. Kısaca</h2>
+<ul>
+<li><strong>Mağazadaki sürümde hiçbir veri cihazınızdan çıkmaz.</strong> Bu sürümde bulut, hesap sunucusu veya eşitleme yoktur.</li>
+<li>Favori kaydettiğiniz sayfaları ve alıntıları tarayıcınızın yerel deposunda tutar. Hesap açmadan (anonim) da çalışır.</li>
+<li>Aynı tarayıcıyı birden çok kişi kullanıyorsa her biri kendi kullanıcı adı ve parolasıyla ayrı yerel hesap açabilir; her hesabın kayıtları ayrı durur. Bu ayrım arayüz düzeyindedir: tarayıcıdaki veri şifrelenmez, tarayıcının geliştirici araçlarına erişen biri okuyabilir.</li>
+<li>Reklam, izleme, analiz aracı veya üçüncü taraf hizmet yoktur. Verileriniz satılmaz, paylaşılmaz.</li>
+<li>Bulut bölümü (§4) yalnız davetli deneme sürümü ve bulutun ileride açılması içindir.</li>
+</ul>
+
+<h2>2. Cihazınızda tutulanlar</h2>
+<p>Kaydettiğiniz her sayfa için tarayıcınızın yerel deposunda (IndexedDB, <code>storage.local</code>) şunlar durur: adres, başlık, alan adı, seçtiğiniz alıntılar ve renkleri, notlarınız, etiketler, sayfanın düz metni (aramak için), küçük resim, kaydın geldiği sayfa ve arama sorgusu, sekme grubu adı, ziyaret sayısı. Ayarlarınız, site ve kelime kurallarınız, ekran kilidi ve parola doğrulama bilgisi (paroladan türetilir, paroladan geri dönülemez) de burada durur.</p>
+<p>Eklenti yalnız <strong>sizin kaydettiğiniz</strong> sayfanın içeriğini okur. "Nereden gelindi" bilgisini yazabilmek için açık sekmelerin geldiği sayfanın adresi, başlığı ve arama sorgusu tarayıcının oturum deposunda (sınırlı sayıda, tarayıcı kapanınca silinir) tutulur; kaydetmediğiniz sekmelerin bu bilgisi hiçbir yere yazılmaz. Kayıtlı alıntıları sayfada boyamak için sayfanın metni cihazda taranır; bu sırada hiçbir şey dışarı gönderilmez.</p>
+
+<h2>3. İzinler ve nedenleri</h2>
+<table>
+<thead><tr><th>İzin</th><th>Neden</th></tr></thead>
+<tbody>
+<tr><td>Bütün sitelere erişim</td><td>Kayıtlı bir sayfaya döndüğünüzde alıntılarınızı yeniden boyamak; her sitede sağ tık menüsüyle kaydetmek; kaydederken görünen sekmeden küçük resim almak. Sayfanın içeriği yalnız siz kaydedince okunur ve cihazda kalır.</td></tr>
+<tr><td>Sekmeler</td><td>Kaydedilen sekmenin adresi ve başlığı; "nereden gelindi" bilgisi.</td></tr>
+<tr><td>Etkin sekme, betik</td><td>Kaydetme anında sayfadan başlık, seçili metin ve düz metni almak.</td></tr>
+<tr><td>Sağ tık menüsü</td><td>Sayfayı veya seçili metni kaydetme; simgeden yan panel ve arşiv.</td></tr>
+<tr><td>Depolama, sınırsız depolama</td><td>Kayıtlar, sayfa metni ve küçük resimler yerel depoda; kayıt çoğalınca tarayıcının boyut sınırına takılmamak için.</td></tr>
+<tr><td>Boşta algılama, zamanlayıcı</td><td>Boşta kalınca ekran kilidini kapatmak.</td></tr>
+<tr><td>Sekme grupları (Chrome); kapsayıcılar ve çerezler (Firefox)</td><td>Kaydedilen sekmenin grup veya kapsayıcı adını kayda yazmak. Firefox'ta kapsayıcı adını okumak çerez iznini de gerektirir; eklenti çerez okumaz, değiştirmez.</td></tr>
+<tr><td>Yer imleri (isteğe bağlı)</td><td>Yalnız tarayıcı yer imlerini içe aktarmayı seçince istenir.</td></tr>
+</tbody>
+</table>
+
+<h2>4. Davetli bulut denemesi</h2>
+<p>Bu bölüm mağazadaki sürüm için geçerli değildir. Davetli deneme sürümünde bulut hesabı açarsanız kayıtlarınız cihazlarınız arasında eşitlenmek için sunucuya gider:</p>
+<table>
+<thead><tr><th>Veri</th><th>Neden</th><th>Nasıl korunur</th></tr></thead>
+<tbody>
+<tr><td>E-posta adresi veya kullanıcı adı</td><td>Giriş</td><td>Düz saklanır (giriş için gerekir)</td></tr>
+<tr><td>Giriş kodu</td><td>E-postaya giden 6 haneli kod</td><td>Yalnız özeti saklanır; 10 dakika geçerlidir</td></tr>
+<tr><td>Parolayla giriş anahtarı</td><td>Parolayla girişi açtıysanız</td><td>Parolanız sunucuya hiç gitmez; cihaz paroladan ayrı bir anahtar türetir, sunucu onun yalnız özetini saklar</td></tr>
+<tr><td>Oturum</td><td>Cihazların girişli kalması</td><td>Yalnız özeti; cihaz adı ve son kullanım zamanı; 365 gün</td></tr>
+<tr><td>Kayıtlar ve sayfa içerikleri</td><td>Cihazlar arası eşitleme</td><td>Sunucu anahtarıyla şifreli (AES-GCM); kimlikler de özetlenir</td></tr>
+<tr><td>Site ve kelime kuralları</td><td>Yalnız "Buluta gönder" derseniz</td><td>Şifreli</td></tr>
+<tr><td>Profil</td><td>Yalnız doldurursanız</td><td>Düz saklanır</td></tr>
+<tr><td>Denetim günlüğü</td><td>Silme ve hesap işlemlerinin kaydı</td><td>Yalnız zaman, işlem türü ve adet; adres, başlık veya metin yoktur</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Genel</strong> ve <strong>Özel</strong> kayıtlar eşitlenir. Bir sınıfı "Gönderme" olarak işaretlerseniz o sınıf hiç gönderilmez; daha önce gönderilmişse sunucudan silinebilir.</li>
+<li><strong>Kasa</strong> kayıtları varsayılan olarak hiç gönderilmez. Kasa eşitlemesini açarsanız uçtan uca şifreli gider: içerik cihazınızda, yalnız parolanızdan türeyen anahtarla şifrelenir; sunucu ve sunucuyu işleten okuyamaz. Buluttaki Kasa kopyası seçtiğiniz gün sayısı sonra kendiliğinden silinir. Kasa kayıtlarının sayfa metni ve küçük resmi buluta gitmez.</li>
+<li>Sunucu, giriş kodlarını göndermek için bir e-posta hizmeti kullanır; bu hizmete yalnız e-posta adresiniz ve kod gider. IP adresiniz yalnız bellekte, kısa süreli oran sınırı için kullanılır, saklanmaz. Bağlantı HTTPS'tir.</li>
+<li>"Hesabı sil" sunucudaki bütün kayıtlarınızı, kurallarınızı, profilinizi, oturumlarınızı ve denetim günlüğünüzü siler. Denetim günlüğü 365 günden eski satırları siler.</li>
+</ul>
+
+<h2>5. Silme ve güvenlik</h2>
+<ul>
+<li>Cihazdaki veriler eklentiyi kaldırınca veya "Çöpü boşalt" / "Kalıcı sil" ile silinir. Tam yedeği istediğiniz zaman dışa aktarabilirsiniz.</li>
+<li>Ekran kilidi kodu ve hesap parolası yalnız cihazınızda doğrulanır. Kurtarma anahtarı yalnız sizde durur; kaybederseniz biz de kurtaramayız.</li>
+</ul>
+
+<h2>6. Değişiklikler ve iletişim</h2>
+<p>Bu metin değişirse güncelleme tarihi değişir ve eklentinin değişiklik notunda belirtilir. Sorular için: <a href="mailto:prime.matcod@gmail.com">prime.matcod@gmail.com</a></p>
+</article>
+
+<article id="en" lang="en">
+<h1>Favori Privacy Policy</h1>
+<p class="meta">Updated: 2026-12-02 · Scope: the Favori browser extension; in the invite-only cloud beta, the Favori server and web archive.</p>
+
+<h2>1. Summary</h2>
+<ul>
+<li><strong>In the store version, no data ever leaves your device.</strong> That version has no cloud, account server or sync.</li>
+<li>Favori keeps the pages and quotes you save in your browser's local storage. It works without an account (anonymous).</li>
+<li>If several people share one browser, each can create a separate local account with a username and password; each account's records are kept apart. This separation is at the interface level: data in the browser is not encrypted, and anyone with access to the browser's developer tools can read it.</li>
+<li>No ads, tracking, analytics or third-party services. Your data is never sold or shared.</li>
+<li>The cloud section (§4) applies only to the invite-only beta and to a possible future cloud release.</li>
+</ul>
+
+<h2>2. What is kept on your device</h2>
+<p>For each page you save, your browser's local storage (IndexedDB, <code>storage.local</code>) holds: address, title, domain, the quotes you highlighted and their colors, your notes, tags, the page's plain text (for search), a thumbnail, the page you came from and the search query, tab group name, and visit count. Your settings, site and keyword rules, screen lock and password check value (derived from the password, cannot be turned back into it) are stored there too.</p>
+<p>The extension reads the content only of pages <strong>you save</strong>. To record where you came from, the referring page's address, title and search query of open tabs are kept in the browser's session storage (limited in number, cleared when the browser closes); for tabs you do not save, this is never written anywhere. To repaint saved quotes, the page text is scanned on your device; nothing is sent out.</p>
+
+<h2>3. Permissions and why</h2>
+<table>
+<thead><tr><th>Permission</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Access to all sites</td><td>Repaint your quotes when you return to a saved page; save from the right-click menu on any site; take a thumbnail of the visible tab when saving. Page content is read only when you save, and stays on your device.</td></tr>
+<tr><td>Tabs</td><td>Address and title of the saved tab; where you came from.</td></tr>
+<tr><td>Active tab, scripting</td><td>Read the title, selected text and plain text of the page at the moment you save.</td></tr>
+<tr><td>Context menus</td><td>Save the page or selected text; open the side panel and archive from the toolbar icon.</td></tr>
+<tr><td>Storage, unlimited storage</td><td>Records, page text and thumbnails in local storage, without hitting the browser's size limit as records grow.</td></tr>
+<tr><td>Idle, alarms</td><td>Lock the screen after you have been idle.</td></tr>
+<tr><td>Tab groups (Chrome); containers and cookies (Firefox)</td><td>Store the saved tab's group or container name with the record. In Firefox, reading the container name also requires the cookies permission; the extension does not read or change cookies.</td></tr>
+<tr><td>Bookmarks (optional)</td><td>Requested only when you choose to import your browser bookmarks.</td></tr>
+</tbody>
+</table>
+
+<h2>4. Invite-only cloud beta</h2>
+<p>This section does not apply to the store version. In the invite-only beta, if you create a cloud account, your records are sent to the server to sync between your devices:</p>
+<table>
+<thead><tr><th>Data</th><th>Why</th><th>Protection</th></tr></thead>
+<tbody>
+<tr><td>Email address or username</td><td>Sign-in</td><td>Stored as is (needed to sign in)</td></tr>
+<tr><td>Sign-in code</td><td>6-digit code sent by email</td><td>Only a hash is stored; valid for 10 minutes</td></tr>
+<tr><td>Password sign-in key</td><td>If you enabled password sign-in</td><td>Your password never reaches the server; the device derives a separate key and the server stores only its hash</td></tr>
+<tr><td>Session</td><td>Keep devices signed in</td><td>Hash only; device name and last use; 365 days</td></tr>
+<tr><td>Records and page content</td><td>Sync between devices</td><td>Encrypted with the server key (AES-GCM); identifiers are hashed</td></tr>
+<tr><td>Site and keyword rules</td><td>Only if you choose "Send to cloud"</td><td>Encrypted</td></tr>
+<tr><td>Profile</td><td>Only if you fill it in</td><td>Stored as is</td></tr>
+<tr><td>Audit log</td><td>Record of deletions and account actions</td><td>Time, action type and count only; no addresses, titles or text</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>General</strong> and <strong>Private</strong> records are synced. If you mark a tier "Do not send", it is never sent; if it was sent before, it can be deleted from the server.</li>
+<li><strong>Vault</strong> records are never sent by default. If you turn on Vault sync, they travel end-to-end encrypted: content is encrypted on your device with a key derived only from your password; neither the server nor its operator can read it. The cloud copy of the Vault is deleted automatically after the number of days you choose. Page text and thumbnails of Vault records never go to the cloud.</li>
+<li>The server uses an email service to send sign-in codes; only your email address and the code go to it. Your IP address is used only in memory for short-term rate limiting and is not stored. Connections use HTTPS.</li>
+<li>"Delete account" removes all your records, rules, profile, sessions and audit log from the server. Audit log rows older than 365 days are deleted.</li>
+</ul>
+
+<h2>5. Deletion and security</h2>
+<ul>
+<li>Data on your device is deleted when you remove the extension, or with "Empty trash" / "Delete permanently". You can export a full backup at any time.</li>
+<li>The screen lock code and account password are checked only on your device. The recovery key stays only with you; if you lose it, we cannot recover it either.</li>
+</ul>
+
+<h2>6. Changes and contact</h2>
+<p>If this policy changes, the update date changes and the extension's release notes say so. Questions: <a href="mailto:prime.matcod@gmail.com">prime.matcod@gmail.com</a></p>
+</article>
+</main>
+</body>
+</html>
