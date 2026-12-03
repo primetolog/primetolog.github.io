@@ -15,13 +15,13 @@
 
 <article id="tr" lang="tr">
 <h1>Favori Gizlilik Metni</h1>
-<p class="meta">Güncelleme: 2026-12-02 · Kapsam: Favori tarayıcı eklentisi; davetli bulut denemesinde Favori sunucusu ve web arşivi.</p>
+<p class="meta">Güncelleme: 2026-12-03 · Kapsam: Favori tarayıcı eklentisi; davetli bulut denemesinde Favori sunucusu ve web arşivi.</p>
 
 <h2>1. Kısaca</h2>
 <ul>
 <li><strong>Mağazadaki sürümde hiçbir veri cihazınızdan çıkmaz.</strong> Bu sürümde bulut, hesap sunucusu veya eşitleme yoktur.</li>
 <li>Favori kaydettiğiniz sayfaları ve alıntıları tarayıcınızın yerel deposunda tutar. Hesap açmadan (anonim) da çalışır.</li>
-<li>Aynı tarayıcıyı birden çok kişi kullanıyorsa her biri kendi kullanıcı adı ve parolasıyla ayrı yerel hesap açabilir; her hesabın kayıtları ayrı durur. Bu ayrım arayüz düzeyindedir: tarayıcıdaki veri şifrelenmez, tarayıcının geliştirici araçlarına erişen biri okuyabilir.</li>
+<li>Aynı tarayıcıyı birden çok kişi kullanıyorsa her biri kendi kullanıcı adı ve parolasıyla ayrı yerel hesap açabilir; her hesabın kayıtları ayrı durur. Bu ayrım arayüz düzeyindedir: veri, tarayıcının yer imlerini sakladığı gibi şifrelenmeden saklanır. Tarayıcının geliştirici araçlarına erişen biri, tarayıcı yer imlerindeki kayıtları okuyabildiği gibi bu verileri de okuyabilir. Ancak çıkışta istenirse kayıtlar şifrelenir: hesap menüsünde <em>Çıkışta kayıtları şifrele</em> seçilip parola girilirse kayıtlar yalnız parolanızın (veya kurtarma anahtarınızın) açtığı bir anahtarla şifrelenir, şifresiz kopya silinir; girişte yeniden açılır. Cihazı birden çok kişi kullanıyorsa ve kayıtlarınızın tamamen görünmez olması isteniyorsa, çıkarken bu kutuyu seçin. <em>Tarayıcı kapanınca hesaptan çık</em> kayıtları şifrelemez. Silinen verinin izleri diskte bir süre kalabilir: tarayıcı, veritabanı dosyalarını kendisi sıkıştırana kadar silinen satırları dosyada tutar (eklenti bunu zorlayamaz); dosyadan çıkan veri de diskteki yeri üzerine yazılana kadar durur. SSD'lerde TRIM açıksa (Windows'ta ve macOS'ta Apple disklerinde varsayılan; Linux'ta çoğunlukla haftalık) disk boşalan yerleri kısa sürede temizler; klasik sabit disklerde iz daha uzun kalır. İşletim sisteminin sayfa ve hazırda bekletme dosyaları ile yedekleri (Dosya Geçmişi, Time Machine vb.) önceki şifresiz kopyayı tutabilir. Diske karşı tam koruma disk şifrelemesidir (BitLocker, FileVault).</li>
 <li>Reklam, izleme, analiz aracı veya üçüncü taraf hizmet yoktur. Verileriniz satılmaz, paylaşılmaz.</li>
 <li>Bulut bölümü (§4) yalnız davetli deneme sürümü ve bulutun ileride açılması içindir.</li>
 </ul>
@@ -79,13 +79,13 @@
 
 <article id="en" lang="en">
 <h1>Favori Privacy Policy</h1>
-<p class="meta">Updated: 2026-12-02 · Scope: the Favori browser extension; in the invite-only cloud beta, the Favori server and web archive.</p>
+<p class="meta">Updated: 2026-12-03 · Scope: the Favori browser extension; in the invite-only cloud beta, the Favori server and web archive.</p>
 
 <h2>1. Summary</h2>
 <ul>
 <li><strong>In the store version, no data ever leaves your device.</strong> That version has no cloud, account server or sync.</li>
 <li>Favori keeps the pages and quotes you save in your browser's local storage. It works without an account (anonymous).</li>
-<li>If several people share one browser, each can create a separate local account with a username and password; each account's records are kept apart. This separation is at the interface level: data in the browser is not encrypted, and anyone with access to the browser's developer tools can read it.</li>
+<li>If several people share one browser, each can create a separate local account with a username and password; each account's records are kept apart. This separation is at the interface level: data is stored unencrypted, the same way the browser stores its bookmarks. Anyone with access to the browser's developer tools can read it, just as they can read the browser's bookmarks. If you choose, records are encrypted on sign-out: tick <em>Encrypt records on sign-out</em> in the account menu and enter your password; your records are then encrypted with a key that only your password (or recovery key) opens, the unencrypted copy is deleted, and they are opened again when you sign in. If several people use the device and you want your records to be completely invisible, tick this box when signing out. <em>Sign out when the browser closes</em> does not encrypt records. Traces of deleted data can stay on disk for a while: the browser keeps deleted rows in its database files until it compacts them itself (the extension cannot force this), and data removed from a file stays on disk until that space is overwritten. On SSDs with TRIM enabled (the default on Windows and on Apple drives in macOS; usually weekly on Linux) the drive clears freed space soon; on hard disks traces stay longer. The operating system's page and hibernation files and backups (File History, Time Machine, etc.) may keep an earlier unencrypted copy. Full protection on disk is disk encryption (BitLocker, FileVault).</li>
 <li>No ads, tracking, analytics or third-party services. Your data is never sold or shared.</li>
 <li>The cloud section (§4) applies only to the invite-only beta and to a possible future cloud release.</li>
 </ul>
